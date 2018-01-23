@@ -1,5 +1,5 @@
 * GetUrlKeyValue () - 
-* _spBodyOnLoadFunctionNames -
+* _spBodyOnLoadFunctionNames - массив имён функций, запускаемых после загрузки страницы
 * _spPageContextInfo -
 * ctx - 
 * WPQ2 -
