@@ -4,3 +4,17 @@
 * ctx - 
 * WPQ2 -
 * SP.SOD.registerSod (key, urlToFile) - регистрирует скрипт на странице
+* SP.SOD.executeFunc (key, obj, callback) - 
+* $get(elId) - находит эл-т по ИД
+* isDefinedAndNotNullOrEmpty(obj) - 
+* AddEvtHandler(htmlElt, onEvt, callback) - 
+* ClkElmt(htmlElt) - 
+* Function.createDelegate(ctx, callback) - создаёт делегат с сохранением текущего контекста
+* STSHtmlEncode(val)
+* GenerateIIDForListItem(ctx, listItem) - 
+* GetTrFromIID (iid) - 
+* GetInnerText(htmlElt) - 
+* SPClientTemplates.Utility.ParseLookupValue(fieldValue) -
+* SPClientTemplates.Utility.ParseMultiLookupValues(fieldValue) - 
+* SPClientTemplates.Utility.BuildLookupValuesAsString(values, bool1, bool2) - 
+* DisplayErrorDialog(title, message) - 
