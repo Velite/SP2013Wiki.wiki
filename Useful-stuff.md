@@ -21,3 +21,4 @@
 * TrimWhiteSpaces(val) - init.js - обрезает непечатные пробельные символы
 * GetSelectedValue(htmlSelectElt) - init.js - получает выбранное значение из селекта
 * GetSelectedText(htmlSelectElt) - init.js - получает выбранный текст из селекта
+* JSRequest - init.js -
