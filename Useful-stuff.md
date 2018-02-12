@@ -25,3 +25,4 @@
 * JSRequest - init.js -
 * HasCssClass(htmlElt, cssClassName, isDelete?) - core.js -
 * getSelectAllCbxFromTable(htmlTblElt) - init.js -
+* SwapImage(imgId, newSrc) - init.js -
