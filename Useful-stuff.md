@@ -18,3 +18,4 @@
 * SPClientTemplates.Utility.ParseMultiLookupValues(fieldValue) - 
 * SPClientTemplates.Utility.BuildLookupValuesAsString(values, bool1, bool2) - 
 * DisplayErrorDialog(title, message) - 
+* TrimWhiteSpaces(val) - init.js - обрезает непечатные пробельные символы
