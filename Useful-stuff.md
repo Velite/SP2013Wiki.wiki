@@ -24,3 +24,4 @@
 * GetSelectedText(htmlSelectElt) - init.js - получает выбранный текст из селекта
 * JSRequest - init.js -
 * HasCssClass(htmlElt, cssClassName, isDelete?) - core.js -
+* getSelectAllCbxFromTable(htmlTblElt) - init.js -
