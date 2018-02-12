@@ -26,3 +26,8 @@
 * HasCssClass(htmlElt, cssClassName, isDelete?) - core.js -
 * getSelectAllCbxFromTable(htmlTblElt) - init.js -
 * SwapImage(imgId, newSrc) - init.js -
+* AbsLeft(htmlElt) - 
+* AbsTop(htmlElt) -
+* GetFirstChildElement(htmlElt) - 
+* registerCssLink(urlToCss, ??) - 
+* replacePlaceholderElement(eltId, htmlVal) - init.js - заменяет эл-т на span с разметкой
