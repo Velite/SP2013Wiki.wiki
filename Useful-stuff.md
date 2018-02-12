@@ -1,4 +1,4 @@
-* GetUrlKeyValue (keyName, unescape?, url?, isCaseSensitive?) - 
+* GetUrlKeyValue (keyName, unescape?, url?, isNotCaseSensitive?) - 
 * _spBodyOnLoadFunctionNames - массив имён функций, запускаемых после загрузки страницы
 * _spPageContextInfo -
 * ctx - 
