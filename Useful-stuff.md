@@ -7,7 +7,8 @@
 * SP.SOD.executeFunc (key, obj, callback) - 
 * $get(elId) - находит эл-т по ИД
 * isDefinedAndNotNullOrEmpty(obj) - 
-* AddEvtHandler(htmlElt, onEvt, callback) - 
+* AddEvtHandler(htmlElt, onEvt, callback) - init.js -
+* RemoveEvtHandler(htmlElt, onEvt, callback) - init.js -
 * ClkElmt(htmlElt) - 
 * Function.createDelegate(ctx, callback) - создаёт делегат с сохранением текущего контекста
 * STSHtmlEncode(val)
@@ -22,3 +23,4 @@
 * GetSelectedValue(htmlSelectElt) - init.js - получает выбранное значение из селекта
 * GetSelectedText(htmlSelectElt) - init.js - получает выбранный текст из селекта
 * JSRequest - init.js -
+* HasCssClass(htmlElt, cssClassName, isDelete?) - core.js -
