@@ -29,6 +29,7 @@
 * AbsLeft(htmlElt) - 
 * AbsTop(htmlElt) -
 * GetFirstChildElement(htmlElt) - 
+* getFirstElementByProperty(parentElt, propName, propVal) - init.js - находит эл-т по значению св-ва
 * registerCssLink(urlToCss, ??) - 
 * replacePlaceholderElement(eltId, htmlVal) - init.js - заменяет эл-т на span с разметкой
 * insertAdjacentElement(parentElt, strPosition, chldElt) - init.js - вставляет дочерний эл-т
