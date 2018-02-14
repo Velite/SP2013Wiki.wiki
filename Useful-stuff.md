@@ -35,3 +35,4 @@
 * insertAdjacentElement(parentElt, strPosition, chldElt) - init.js - вставляет дочерний эл-т
 * insertAdjacentHTML(parentElt, strPosition, htmlMarkup) - init.js - вставляет разметку
 * GetThemedImageUrl(imgWithExt) - init.js - возвращает путь к картинке с ревизией
+* newE(htmlTag) - init.js - создаёт эл-т
