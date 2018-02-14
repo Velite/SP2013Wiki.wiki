@@ -1,4 +1,5 @@
 * GetUrlKeyValue (keyName, isEscape?, url?, isNotCaseSensitive?) - 
+* AjaxNavigate$combineURL(url1, url2)
 * RemoveQueryParameterFromUrl(url, param) -
 * _spBodyOnLoadFunctionNames - массив имён функций, запускаемых после загрузки страницы
 * _spPageContextInfo -
