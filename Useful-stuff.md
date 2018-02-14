@@ -18,6 +18,7 @@
 * GenerateIIDForListItem(ctx, listItem) - 
 * GetTrFromIID (iid) - 
 * GetInnerText(htmlElt) - 
+* setInnerText(htmlElt, txt)
 * SPClientTemplates.Utility.ParseLookupValue(fieldValue) -
 * SPClientTemplates.Utility.ParseMultiLookupValues(fieldValue) - 
 * SPClientTemplates.Utility.BuildLookupValuesAsString(values, bool1, bool2) - 
