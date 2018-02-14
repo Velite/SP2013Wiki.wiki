@@ -1,4 +1,5 @@
 * GetUrlKeyValue (keyName, isEscape?, url?, isNotCaseSensitive?) - 
+* RemoveQueryParameterFromUrl(url, param) -
 * _spBodyOnLoadFunctionNames - массив имён функций, запускаемых после загрузки страницы
 * _spPageContextInfo -
 * ctx - 
