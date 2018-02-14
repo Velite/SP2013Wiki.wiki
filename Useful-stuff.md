@@ -3,7 +3,8 @@
 * _spPageContextInfo -
 * ctx - 
 * WPQ2 -
-* SP.SOD.registerSod (key, urlToFile) - регистрирует скрипт на странице
+* RegisterSod (key, urlToFile) - регистрирует скрипт на странице
+* LoadSodByKeySync(key) - блокирует поток до полной загрузки
 * SP.SOD.executeFunc (key, obj, callback) - 
 * $get(elId) - находит эл-т по ИД
 * isDefinedAndNotNullOrEmpty(obj) - 
@@ -37,3 +38,4 @@
 * GetThemedImageUrl(imgWithExt) - init.js - возвращает путь к картинке с ревизией
 * newE(htmlTag) - init.js - создаёт эл-т
 * EEDecodeSpecialChars(str) - init.js - заменяет все lt amp и тд на символы
+* GetCookieEx/SetCookieEx (b, c, a, d)
