@@ -36,4 +36,4 @@
 * insertAdjacentHTML(parentElt, strPosition, htmlMarkup) - init.js - вставляет разметку
 * GetThemedImageUrl(imgWithExt) - init.js - возвращает путь к картинке с ревизией
 * newE(htmlTag) - init.js - создаёт эл-т
-* EEDecodeSpecialChars(str) - init.js - заменяет все lt ampи тд на символы
+* EEDecodeSpecialChars(str) - init.js - заменяет все lt amp и тд на символы
