@@ -8,7 +8,10 @@
 * RegisterSod (key, urlToFile) - регистрирует скрипт на странице
 * LoadSodByKeySync(key) - блокирует поток до полной загрузки
 * SP.SOD.executeFunc (key, obj, callback) - 
+* EnsureScriptFunc(sodKey, nameObj, callback) - аналог SP.SOD.executeFunc
+* hideElement(htmlElt) - core.js
 * $get(elId) - находит эл-т по ИД
+* isVisible(htmlElt) - 
 * isDefinedAndNotNullOrEmpty(obj) - 
 * AddEvtHandler(htmlElt, onEvt, callback) - init.js -
 * RemoveEvtHandler(htmlElt, onEvt, callback) - init.js -
@@ -42,6 +45,3 @@
 * newE(htmlTag) - init.js - создаёт эл-т
 * EEDecodeSpecialChars(str) - init.js - заменяет все lt amp и тд на символы
 * GetCookieEx/SetCookieEx (b, c, a, d)
-* hideElement(htmlElt) - core.js
-* isDefinedAndNotNullOrEmpty(obj)
-* EnsureScriptFunc(sodKey, nameObj, callback) - аналог SP.SOD.executeFunc
