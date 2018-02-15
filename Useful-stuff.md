@@ -30,6 +30,7 @@
 * GetSelectedValue(htmlSelectElt) - init.js - получает выбранное значение из селекта
 * GetSelectedText(htmlSelectElt) - init.js - получает выбранный текст из селекта
 * JSRequest - init.js -
+* addClass(htmlElt, className) - 
 * HasCssClass(htmlElt, cssClassName, isDelete?) - core.js -
 * getSelectAllCbxFromTable(htmlTblElt) - init.js -
 * SwapImage(imgId, newSrc) - init.js -
