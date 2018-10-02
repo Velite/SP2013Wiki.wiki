@@ -46,3 +46,4 @@
 * newE(htmlTag) - init.js - создаёт эл-т
 * EEDecodeSpecialChars(str) - init.js - заменяет все lt amp и тд на символы
 * GetCookieEx/SetCookieEx (b, c, a, d)
+* AjaxNavigate$convertMDSURLtoRegularURL(a)
